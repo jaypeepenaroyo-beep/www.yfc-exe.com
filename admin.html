@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administrator | Youth for Change Executive Branch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Youth for Change</a><span id="who" hidden></span></div></header>
+<main class="wrap">
+  <form id="login" class="panel" hidden>
+    <h1>Administrator sign in</h1>
+    <label>Username<input name="username" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button>Sign in</button>
+    <p class="msg err" id="loginErr" role="alert"></p>
+  </form>
+  <div id="app" hidden>
+    <h1>Manage the Executive Branch page</h1>
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <div id="panel"></div>
+    <div class="bar" id="bar"><button id="save">Save changes</button><button class="ghost" id="out">Sign out</button><span class="msg" id="msg" role="status"></span></div>
+  </div>
+</main>
+<script src="/admin.js"></script>
+</body>
+</html>
